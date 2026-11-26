@@ -1,0 +1,7 @@
+<p>Aplicação: <strong>$client_id</strong></p>
+<p>Escopos solicitados: <strong>$scope</strong></p>
+<form action="/authorize" method="post" class="d-flex gap-2">
+    <input type="hidden" name="csrf" value="$csrf">
+    <button class="btn btn-primary" name="action" value="allow">Permitir</button>
+    <button class="btn btn-outline-light" name="action" value="deny">Recusar</button>
+</form>

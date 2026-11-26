@@ -1,0 +1,14 @@
+<p class="alert alert-danger" $error_hidden>Usuário ou senha inválidos.</p>
+<form action="$login_action" method="post">
+    <input type="hidden" name="csrf" value="$csrf">
+    <input type="hidden" name="action" value="login">
+
+    <label class="form-label" for="username">Usuário</label>
+    <input class="form-control mb-3" id="username" name="username" autocomplete="username" required>
+
+    <label class="form-label" for="password">Senha</label>
+    <input class="form-control mb-3" id="password" name="password" type="password" autocomplete="current-password" required>
+
+    <button class="btn btn-primary">Entrar</button>
+</form>
+<a class="d-inline-block mt-3" href="/registrar">Criar conta no provedor</a>

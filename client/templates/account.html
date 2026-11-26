@@ -1,0 +1,17 @@
+<dl>
+    <dt>Nome</dt>
+    <dd>$full_name</dd>
+    <dt>Usuário</dt>
+    <dd class="text-break">$user_name</dd>
+    <dt>Perfil</dt>
+    <dd>$role</dd>
+    <dt>Identificador local</dt>
+    <dd>$user_id</dd>
+</dl>
+<div class="d-flex flex-wrap gap-2">
+    <a class="btn btn-outline-primary" href="/admin" $admin_link_hidden>Área administrativa</a>
+    <form action="/logout" method="post">
+        <input type="hidden" name="csrf" value="$csrf">
+        <button class="btn btn-outline-secondary">Sair do portal</button>
+    </form>
+</div>

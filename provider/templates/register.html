@@ -1,0 +1,19 @@
+<p class="alert alert-danger" $error_hidden>$error</p>
+<form method="post">
+    <input type="hidden" name="csrf" value="$csrf">
+
+    <label class="form-label" for="username">Usuário (letras, números, ponto, hífen ou sublinhado)</label>
+    <input class="form-control mb-3" id="username" name="username" autocomplete="username" required>
+
+    <label class="form-label" for="name">Nome completo</label>
+    <input class="form-control mb-3" id="name" name="name" autocomplete="name" required>
+
+    <label class="form-label" for="email">E-mail</label>
+    <input class="form-control mb-3" id="email" name="email" type="email" autocomplete="email" required>
+
+    <label class="form-label" for="password">Senha (12 a 72 bytes)</label>
+    <input class="form-control mb-3" id="password" name="password" type="password" autocomplete="new-password" required>
+
+    <button class="btn btn-primary">Criar conta</button>
+</form>
+<a class="d-inline-block mt-3" href="/entrar">Já tenho conta</a>

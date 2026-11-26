@@ -1,0 +1,14 @@
+<p>Gerencie a conta usada para entrar no portal.</p>
+<div $login_hidden>
+    <a class="btn btn-primary me-2" href="/entrar">Entrar no provedor</a>
+    <a class="btn btn-outline-light" href="/registrar">Criar conta</a>
+</div>
+<div $account_hidden>
+    <p>Conta autenticada: <strong>$full_name</strong></p>
+    <a class="btn btn-primary me-2" href="$portal_login">Autorizar acesso ao portal</a>
+    <a class="btn btn-outline-light" href="/logout">Encerrar sessão</a>
+</div>
+<div class="d-flex flex-wrap gap-3 mt-4">
+    <a href="/.well-known/openid-configuration">Descoberta</a>
+    <a href="/jwks.json">Chaves públicas</a>
+</div>
